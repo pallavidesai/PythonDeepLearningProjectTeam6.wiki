@@ -28,7 +28,13 @@ The trained data is cross-validated to obtain the accuracy of the built model.Ne
 ## Objectives:
 
 Objective of this project is to determine whether the cancer is malignant or benign using 6 factors mentioned below There is current method called Mammography which is being currently used to determine Breast cancer. But this technique gives false positives in about 70% of the times. So there is need for system that considers other attributes also to come to conclusion. Hence Objective of this project is to consider following factors and then declare cancer as either benign or malignant. 
- 
+1.	BI-RADS assessment: 1 to 5 (ordinal, non-predictive!)
+2.	Age: patient's age in years (integer)
+3.	Shape: mass shape: round=1 oval=2 lobular=3 irregular=4 (nominal)
+4.	Margin: mass margin: circumscribed=1 microlobulated=2 obscured=3 ill-defined=4 spiculated=5 (nominal)
+5.	Density: mass density high=1 iso=2 low=3 fat-containing=4 (ordinal)
+6.	Severity: benign=0 or malignant=1 (binominal, goal field!)
+
 ## System features:
 
 -	Classifies based on millions of similar conditions
@@ -46,6 +52,10 @@ Mammographic Mass Data set
 Kaggle
 
 ## Related Works:
+
+https://www.kaggle.com/overratedgman/mammographic-mass-data-set
+http://archive.ics.uci.edu/ml/datasets/mammographic+mass
+
  
 
 
