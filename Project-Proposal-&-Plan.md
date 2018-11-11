@@ -20,9 +20,9 @@
 
 Breast cancer in majority of times is determined by Mammography. But this method gives a lot of false positives. So to declare whether the cancer is benign or malignant, Mammography cannot be only factor. Currently doctors are relying on only Mammography and hence gives a lot of false alarms. Here in our proposed project we are taking into considerations like BI-RADS attributes and person’s age to conclude whether the cancer is malignant. 
 
-## Significance/ Uniqueness:
+## Significance :
 
-We are intending to do build a machine learning algorithm that reads the training data to understand the discrimination of benign and malignant cancer outcomes.
+We are intending to do build a deep learning algorithm that reads the training data to understand the discrimination of benign and malignant cancer outcomes.
 The trained data is cross-validated to obtain the accuracy of the built model.New data or test data is given as input to the model. The model classifies whether the result of mammogram is benign or malignant. This could be help doctor make a decision by taking his evaluation into consideration. This improves the chance of detection and reduces the unnecessary biopsies. 
 
 ## Objectives:
