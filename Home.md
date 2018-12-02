@@ -1,23 +1,43 @@
 ## Approach : Using k-nearest neighbors
 
 * k-nearest neighbors is classification algorithm 
+* Since it is classification algorithm, it decides which category the data point belongs to as shown below.
 
-### K for Assigned from 1 to 15
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/kmeansDef.PNG)
+
+* The value "k" will determine how many data points around should be considered to make classification as shown in the below image.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Keffect.PNG)
+
+* And hence when we building our model we iterated to decide value of K as shown in below snippet
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/kmeanscode.PNG)
 
-### K=1 to K= 15
+* In the loop we are building the model. We are creating KNeighborsClassifier and fitting as shown in below code snippets.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/knnModel.PNG)
+
+* Validation of the model is done using K-fold cross validation
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/valid.PNG)
+
+## Result of RNN
+
+###  For K=1 to K= 15
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/k%3D15.PNG)
 
-### K= 15 to K=30
+### For K= 15 to K=30
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/k%3D30.PNG)
 
-### To k=45
+### For K= 31 to K=45
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/k%3D45.PNG)
 
-### Best : K=7
+## Best : K=7
+## Accuracy : 0.7940595133145824
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/k%3D7best.PNG)
+
+
