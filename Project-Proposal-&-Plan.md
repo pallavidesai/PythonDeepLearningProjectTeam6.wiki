@@ -26,15 +26,12 @@
 
 ## Objectives:
 
-![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/objective.PNG)
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/objec.PNG)
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/objective1.PNG)
 
 ## System features:
 
--	Classifies based on millions of similar conditions
--	Larger data set to evaluate all possibilities
--	Predicts the percentage of chance of being malignant.
--	Gives the accuracy of the model itself so that we can go for other opinion too based on its evaluation
--	Can be installed in doctor’s office
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/systemFeatures.PNG)
 
 ## Dataset: 
 
