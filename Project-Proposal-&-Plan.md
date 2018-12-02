@@ -20,7 +20,7 @@
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/motivation.PNG)
 
-## Significance :1st_place_medal: 
+## Significance :
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/significa.PNG)
 
