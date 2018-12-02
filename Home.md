@@ -12,9 +12,7 @@
 
 3.	Mihir Pitale – 25
 
-## Introduction 
-
-
+# Introduction 
 
 ## Motivation:  
 
