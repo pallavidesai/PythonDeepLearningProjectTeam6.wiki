@@ -41,6 +41,36 @@ Objective of this project is to determine whether the cancer is malignant or ben
 -	Gives the accuracy of the model itself so that we can go for other opinion too based on its evaluation
 -	Can be installed in doctor’s office
 
+# Preparing Data 
+
+### Step 1: Import Dataset file using pandas library 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/import.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/describe0.PNG)
+
+
+### Step 2: If there is any missing data in file convert it into Nan value.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/nan.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/describe0.PNG)
+
+### Step 3 : Avoid Biasing before dropping data 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/bias.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/describe1.PNG)
+
+### Step 4 : Convert data to array
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/features.PNG)
+
+### Step 4 : Normalizing data using preprocessing.StandardScaler()
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/normalisation.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/describe1.PNG)
 
 # Approach : Using k-nearest neighbors
 
