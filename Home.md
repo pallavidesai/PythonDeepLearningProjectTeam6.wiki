@@ -91,6 +91,31 @@ We are creating LogisticRegression() model and fitting it as shown in below code
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Logisticresult.PNG)
 
+# Approach : Using Random Forest
+
+* Random forest will build multiple decision trees
+* These decision trees are them merged to get accurate prediction 
+* This technique can both used in classification and regression
+
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Rf.PNG)
+
+## Implementation
+
+We are creating RandomForestClassifier() model and fitting it as shown in below code snippets.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/RFMOdel.PNG)
+
+* Validation of the model is done using K-fold cross validation
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/valid.PNG)
+
+## Result
+
+## Accuracy : 0.7540496480696304
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/RAndomForestResult.PNG)
+
 
 
 
