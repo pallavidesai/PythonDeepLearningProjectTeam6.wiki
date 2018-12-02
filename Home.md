@@ -1,4 +1,4 @@
-## Approach : Using k-nearest neighbors
+# Approach : Using k-nearest neighbors
 
 * k-nearest neighbors is classification algorithm 
 * Since it is classification algorithm, it decides which category the data point belongs to as shown below.
@@ -8,6 +8,8 @@
 * The value "k" will determine how many data points around should be considered to make classification as shown in the below image.
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Keffect.PNG)
+
+## Implementation 
 
 * And hence when we building our model we iterated to decide value of K as shown in below snippet
 
@@ -39,5 +41,34 @@
 ## Accuracy : 0.7940595133145824
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/k%3D7best.PNG)
+
+# Approach : Using Naive Bayes
+
+* This technique is based on Bayes’ Theorem
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/BAyes.PNG)
+
+* According to this algorithm , given a class presence of one particular feature is independent of the other feature
+* Using this assumption this classifier classifies a given data point 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/baiyes2.PNG)
+
+## Implementation
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/naivemodel.PNG)
+
+* Validation of the model is done using K-fold cross validation
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/valid.PNG)
+
+## Result
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/naiveResult.PNG)
+
+ 
+
+
+
+
 
 
