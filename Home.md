@@ -55,6 +55,8 @@
 
 ## Implementation
 
+We are creating GaussianNBand() model and fitting it as shown in below code snippets.
+
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/naivemodel.PNG)
 
 * Validation of the model is done using K-fold cross validation
@@ -63,7 +65,34 @@
 
 ## Result
 
+## Accuracy : 0.7867865188978912
+
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/naiveResult.PNG)
+
+# Approach : Using Logistic Regression
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Logistic1.PNG)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Logistic2.PNG)
+
+## Implementation
+
+We are creating LogisticRegression() model and fitting it as shown in below code snippets.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Logisticmodel.PNG)
+
+* Validation of the model is done using K-fold cross validation
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/valid.PNG)
+
+## Result
+
+## Accuracy : 0.8073583532737221
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Logisticresult.PNG)
+
+
+
 
  
 
