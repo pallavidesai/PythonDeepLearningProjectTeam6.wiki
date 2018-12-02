@@ -35,6 +35,14 @@ Objective of this project is to determine whether the cancer is malignant or ben
 5.	Density: mass density high=1 iso=2 low=3 fat-containing=4 (ordinal)
 6.	Severity: benign=0 or malignant=1 (binominal, goal field!)
 
+## System features:
+
+-	Classifies based on millions of similar conditions
+-	Larger data set to evaluate all possibilities
+-	Predicts the percentage of chance of being malignant.
+-	Gives the accuracy of the model itself so that we can go for other opinion too based on its evaluation
+-	Can be installed in doctor’s office
+
 
 # Approach : Using k-nearest neighbors
 
