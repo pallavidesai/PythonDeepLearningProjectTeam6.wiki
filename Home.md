@@ -190,10 +190,192 @@ We are creating RandomForestClassifier() model and fitting it as shown in below 
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/RAndomForestResult.PNG)
 
+# Approach : Using Decision Tree
+* Decision tree is the most ground-breaking and prevalent device for classification and prediction methodology. A 
+  Decision tree is a flowchart like tree structure, where each inner node means a test on a trait, each branch 
+  speaks to a result of the test, and each leaf node (terminal node) holds a class name 
+* It classifies and goes down in a hierarchical manner from root node to the leaf node
+* Whole process is done to classify the given instance.
+* Decision Tree can handle both continuous and categorical variable without much of computation process
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/Decisiontree.gif)
+
+* A minute disadvantage of this decision tree is that Decision-tree learners can create over-complex trees that do not generalize the data well. This is called overfitting. Also small change in the data can cause a completely different tree being produced which is called as variance.
+
+## Implementation
+* Firstly, we input the data set from .csv and specify the missing values of “?” so that they won’t be a problem, thereby refining our dataset in to number of rows and columns without missing values.
+* Some data was missing, so we made sure we had to drop the missing data values and describe the data as whole number.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/DT1.PNG)
+
+* Features, classes and names of the data sets are defined. Additionally, we scale and fit the data through standard scaler.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/DT2.PNG)
+
+* Decision tree does the train_test_split at first and then have the decision tree classifier to merge the data and fit it through training input to print the output accuracy.
+* Validation of model is done using K-fold validation.
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/DT3.PNG)
+
+## Result
+
+## Accuracy from the decision tree is 0.7355769230769231
+## Accuracy from K-fold validation is 0.7373557945552291
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/DTOutput.JPG)
+
+# Approach : Using Linear SVM
+
+* Linear Support Vector machine is advanced way of clustering the data and divides the data into best fit linear hyperplane.
+* The svm.svc splits the data in to clusters and uses different kernel tricks to test it
+* It is a supervised learning techinique
+* Linear Kernel: K(X,Y)=XTY
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/pPraK.png)
+
+## Implementation
+
+* After normalizing the data using preprocessing.Standard scaler which is common in our case for all models, we apply linear SVM by specifying the kernel and C value which is default set to 1.
+* C value is basically error penalty term, how nicely you want to classify the data appropriately.
+* Then , model is fitted and predicted accordingly with the desired accuracy as the output.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/LineraSVM.PNG)
+
+## Result
+## Accuracy from the LinearSVM is 0.769230769230793
+## Accuracy from 10-fold validation is 0.7964988884352
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/linearsvmoutput.JPG)
+
+## Approach: Using Poly SVM
+
+* Poly Support Vector machine is advanced way of clustering the data and divides the data into best fit non-linear hyperplane.
+* Degree value is used which tries to fit data best to the existing plane
+* The svm.svc splits the data in to clusters and uses different kernel tricks to test it
+* It is a supervised learning techinique
+* Polynomial kernel: K(X,Y)=(γ⋅XTY+r)d,γ>0
+* Here rr, dd, and γγ are kernel parameters
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/poly.png)
+
+## Implementation
+
+* After normalizing the data using preprocessing.Standard scaler which is common in our case for all models, we apply poly SVM by specifying the kernel and C value which is default set to 1.
+* C value is basically error penalty term, how nicely you want to classify the data appropriately.
+* Degree parameter is passed for degree of svc class which is basically degree of the polynomial.
+* Then, model is fitted and predicted accordingly with the desired accuracy as the output.
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/PolySVM.PNG)
+
+## Result
+## Accuracy from the Poly SVM is 0.75
+## Accuracy from 10-fold validation is 0.7927753932599667
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/polysvmoutput.JPG)
+
+## Approach: Using rbf SVM
+
+* RBF uses normal curves around the data points, and sums these so that the decision boundary can be defined by a type of topology condition such as curves where the sum is above a value of 0.5. 
+* Gamma value is used which tries to fit data best to the existing plane
+* The svm.svc splits the data in to clusters and uses different kernel tricks to test it
+* It is a supervised learning techinique
+* Radial basis function (RBF) 
+* Kernel: K(X,Y)=exp(∥X−Y∥2/2σ2)K(X,Y)=exp⁡(‖X−Y‖2/2σ2) which in simple form can be written as exp(−γ⋅∥X−Y∥2),γ>0exp⁡(−γ⋅‖X−Y‖2),γ>0
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/svc_parameters_using_rbf_kernel_15_0.png)
+
+## Implementation
+
+* After normalizing the data using preprocessing.Standard scaler which is common in our case for all models, we apply rbf SVM by specifying the kernel and C value which is default set to 1.
+* C value is basically error penalty term, how nicely you want to classify the data appropriately.
+* Then, model is fitted and predicted accordingly with the desired accuracy as the output
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/rbfsvm.PNG)
+
+## Result
+
+## Accuracy from the RBFSVM is 0.77887665364384634
+## Accuracy from 10-fold validation is 0.8048454945363
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/rbfsvm.PNG)
+
+## Approach: Using Sigmoid SVM
+
+* Sigmoid Support Vector machine is advanced way of clustering the data and returns the value of either 0 or 1 as the output of accuracy.
+* It is a non-PSD kernel
+* Gamma value is used which tries to fit data best to the existing plane
+* The svm.svc splits the data in to clusters and uses different kernel tricks to test it
+* It is a supervised learning techinique
+* Sigmoid Kernel: K(X,Y)=tanh(γ⋅XTY+r)K(X,Y)=tanh⁡(γ⋅XTY+r) which is similar to the sigmoid function in logistic regression
+* Here rr, dd, and γγ are kernel parameters
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/nonsep_svm_sigmoid.png)
+
+## Implementation
+
+* After normalizing the data using preprocessing.Standard scaler which is common in our case for all models, we apply sigmoid SVM by specifying the kernel and C value which is default set to 1.
+* C value is basically error penalty term, how nicely you want to classify the data appropriately.
+* Then, model is fitted and predicted accordingly with the desired accuracy as the output.
+
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/sigmoidsvm.PNG)
+
+## Result
+
+## Accuracy from the Sigmoid SVM is 0.701975445757
+## Accuracy from 10-fold validation is 0.7351976785865
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/sigmoidoutput.JPG)
+
+## Conclusion
+* We hereby came with a general and productive conclusion by implementing neural networks classification models and implementing it on the data set, thereby training and testing our model to find out whether the tumor is Malignant or benign.
+* Analysis was done using k-fold validation for accuracy purposes.
+* This structure is easy to deploy in doctor's office and would save additional cost and time required to put in for testing purposes in order to identify if the tumor is benign or malignant.
+* Also, It can be further modified in terms of parameters by adding them, in our case we used age, intensity, shape.
+* This project can also be deployed on a website and hosted virtually thereby providing ease of usage because of its easy to understand interface.
 
 
 
- 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
