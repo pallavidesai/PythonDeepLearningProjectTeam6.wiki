@@ -326,7 +326,29 @@ We are creating RandomForestClassifier() model and fitting it as shown in below 
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/sigmoidoutput.JPG)
 
+## Neural Network 
+
+* After doing all models we came to implement our model using neural network 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/neural_network.PNG)
+
+* We created 2 hidden layers
+* 1 input layer and 1 output layer 
+
+## Implementation
+
+* We created a model and added hidden layers that is shown in below code snippet 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/model.PNG)
+
+## Results 
+
+## Accuracy : 0.8060240973909216
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/neuralNetwork.PNG) 
+
 ## Conclusion
+
 * We hereby came with a general and productive conclusion by implementing neural networks classification models and implementing it on the data set, thereby training and testing our model to find out whether the tumor is Malignant or benign.
 * Analysis was done using k-fold validation for accuracy purposes.
 * This structure is easy to deploy in doctor's office and would save additional cost and time required to put in for testing purposes in order to identify if the tumor is benign or malignant.
