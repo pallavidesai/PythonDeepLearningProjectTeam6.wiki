@@ -14,15 +14,6 @@
 
 # Introduction 
 
-## Motivation:  
-
-Breast cancer in majority of times is determined by Mammography. But this method gives a lot of false positives. So to declare whether the cancer is benign or malignant, Mammography cannot be only factor. Currently doctors are relying on only Mammography and hence gives a lot of false alarms. Here in our proposed project we are taking into considerations like BI-RADS attributes and person’s age to conclude whether the cancer is malignant. 
-
-## Significance :
-
-We are intending to do build a deep learning algorithm that reads the training data to understand the discrimination of benign and malignant cancer outcomes.
-The trained data is cross-validated to obtain the accuracy of the built model.New data or test data is given as input to the model. The model classifies whether the result of mammogram is benign or malignant. This could be help doctor make a decision by taking his evaluation into consideration. This improves the chance of detection and reduces the unnecessary biopsies. 
-
 ## Objectives:
 
 Objective of this project is to determine whether the cancer is malignant or benign using 6 factors mentioned below There is current method called Mammography which is being currently used to determine Breast cancer. But this technique gives false positives in about 70% of the times. So there is need for system that considers other attributes also to come to conclusion. Hence Objective of this project is to consider following factors and then declare cancer as either benign or malignant. 
@@ -32,6 +23,19 @@ Objective of this project is to determine whether the cancer is malignant or ben
 4.	Margin: mass margin: circumscribed=1 microlobulated=2 obscured=3 ill-defined=4 spiculated=5 (nominal)
 5.	Density: mass density high=1 iso=2 low=3 fat-containing=4 (ordinal)
 6.	Severity: benign=0 or malignant=1 (binominal, goal field!)
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/mammography1.PNG)
+
+## Motivation:  
+
+Breast cancer in majority of times is determined by Mammography. But this method gives a lot of false positives. So to declare whether the cancer is benign or malignant, Mammography cannot be only factor. Currently doctors are relying on only Mammography and hence gives a lot of false alarms. Here in our proposed project we are taking into considerations like BI-RADS attributes and person’s age to conclude whether the cancer is malignant. 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/mammography.PNG)
+
+## Significance :
+
+We are intending to do build a deep learning algorithm that reads the training data to understand the discrimination of benign and malignant cancer outcomes.
+The trained data is cross-validated to obtain the accuracy of the built model.New data or test data is given as input to the model. The model classifies whether the result of mammogram is benign or malignant. This could be help doctor make a decision by taking his evaluation into consideration. This improves the chance of detection and reduces the unnecessary biopsies. 
 
 ## System features:
 
@@ -347,6 +351,12 @@ We are creating RandomForestClassifier() model and fitting it as shown in below 
 
 ![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/neuralNetwork.PNG) 
 
+## Final Model
+
+* Takes input from user and gives us whether cancer is benign or malignant 
+
+![](https://github.com/pallavidesai/PythonDeepLearningProjectTeam6/blob/master/document/result.PNG)
+
 ## Conclusion
 
 * We hereby came with a general and productive conclusion by implementing neural networks classification models and implementing it on the data set, thereby training and testing our model to find out whether the tumor is Malignant or benign.
@@ -354,6 +364,16 @@ We are creating RandomForestClassifier() model and fitting it as shown in below 
 * This structure is easy to deploy in doctor's office and would save additional cost and time required to put in for testing purposes in order to identify if the tumor is benign or malignant.
 * Also, It can be further modified in terms of parameters by adding them, in our case we used age, intensity, shape.
 * This project can also be deployed on a website and hosted virtually thereby providing ease of usage because of its easy to understand interface.
+
+References 
+
+* http://archive.ics.uci.edu/ml/datasets/mammographic+mass
+* https://ieeexplore.ieee.org/document/8105545
+* https://www.kaggle.com/overratedgman/mammographic-mass-data-set/kernels
+* https://medium.com/@ericscuccimarra/convnets-for-classifying-ddsm-mammograms-1739e0fe8028
+* https://www.youtube.com/watch?v=yftN1D6KrEk
+
+
 
 
 
